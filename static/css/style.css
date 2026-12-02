@@ -453,3 +453,12 @@ section:hover {
         color: var(--gray-800) !important;
     }
 }
+
+/* Flat publication cards with preview figure */
+.publication { background: none; border-left: none; border-radius: 0; padding: 18px 0; margin-bottom: 0; border-bottom: 1px solid var(--gray-200, #e5e7eb); }
+.publication:last-of-type { border-bottom: none; }
+.publication.has-thumb { display: flex; gap: 20px; align-items: flex-start; }
+.pub-thumb { flex: 0 0 220px; max-width: 220px; }
+.pub-thumb img { width: 100%; height: auto; max-height: 160px; object-fit: contain; border-radius: 6px; border: 1px solid var(--gray-200, #e5e7eb); background: #fff; display: block; }
+.pub-body { flex: 1; min-width: 0; }
+@media (max-width: 700px) { .publication.has-thumb { flex-direction: column; } .pub-thumb { flex-basis: auto; max-width: 100%; } .pub-thumb img { max-height: 220px; } }
